@@ -1,0 +1,11 @@
+.azure-env
+*.tfstate
+*.tfstate.*
+.terraform/
+terraform/.terraform/
+terraform/terraform.tfvars
+terraform/tfplan
+crash.log
+*.pem
+*.key
+.DS_Store

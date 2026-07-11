@@ -1,0 +1,8 @@
+subscription_id      = "00000000-0000-0000-0000-000000000000"
+resource_group_name  = "rg-aks-devops-junction"
+location             = "centralus"
+cluster_name         = "aks-devops-junction"
+dns_prefix           = "aksdevopsjunction"
+node_count           = 1
+vm_size              = "Standard_B2ps_v2"
+ssh_public_key_path  = "~/.ssh/aks_devops_junction.pub"
